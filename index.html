@@ -1,253 +1,92 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Plano de Tráfego · Diretoria Gênesis</title><meta name="robots" content="noindex"><link rel="icon" href="selo-genesis.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
-<style>:root{--vinho:#3E0B14;--vinho2:#5A1220;--creme:#FBF6EE;--creme2:#F3EADB;--ouro:#C9A24A;--ouro-esc:#8A6A22;--vermelho:#C8102E;--texto:#4A3A36;--texto-claro:#E9D9C9}
-section{padding:128px;font-family:'Montserrat',Arial,sans-serif;color:var(--texto);background:var(--creme);display:flex;flex-direction:column;gap:40px}
-section.escuro{background:var(--vinho);color:var(--texto-claro)}
-section.rodape{padding:128px 128px 160px}
-h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;margin:0;line-height:1.05}
-h1{font-size:96px}
-h2{font-size:60px;color:var(--vinho)}
-.escuro h2,.escuro h1{color:var(--creme)}
-h3{font-family:'Montserrat',Arial,sans-serif;font-size:32px;font-weight:700;margin:0;color:var(--vinho)}
-.escuro h3{color:var(--ouro)}
-p{font-size:28px;line-height:1.4;margin:0}
-.olho{font-size:24px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--vermelho)}
-.escuro .olho{color:var(--ouro)}
-.script{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:500;color:var(--ouro)}
-.fio{width:120px;height:4px;background:var(--ouro);border:none;margin:0}
-.cards{display:flex;gap:32px}
-.card{flex:1;background:#FFFDF9;border-top:6px solid var(--ouro);border-radius:8px;padding:40px;display:flex;flex-direction:column;gap:16px;box-shadow:0 10px 30px rgba(62,11,20,.08)}
-.escuro .card{background:var(--vinho2);box-shadow:none}
-.card .num{font-family:'Playfair Display',Georgia,serif;font-size:56px;font-weight:700;color:var(--vermelho);line-height:1}
-.escuro .card .num{color:var(--ouro)}
-.card p{font-size:26px}
-.foot{position:absolute;left:128px;right:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between;font-size:24px;color:var(--ouro-esc)}
-.escuro .foot{color:var(--ouro)}
-.foot p{font-size:24px}
-table{border-collapse:collapse;width:100%;font-size:24px}
-th{background:var(--vinho);color:var(--creme);text-align:left;padding:16px 20px;font-weight:700}
-td{padding:16px 20px;border-bottom:1px solid #E2D3BE;vertical-align:top;line-height:1.35}
-td b{color:var(--vinho)}
-ul{margin:0;padding-left:36px;font-size:28px;line-height:1.5}
-.selo{width:220px;height:220px;border-radius:50%;border:3px solid var(--ouro);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
-@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.anim{animation:sobe .6s ease-out both}
-.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
-.duas{display:flex;gap:48px;flex:1}
-.col{flex:1;display:flex;flex-direction:column;gap:20px}
-.col ul{font-size:26px}
-.tag{display:inline-block;background:var(--creme2);color:var(--vinho);font-weight:700;font-size:24px;padding:8px 18px;border-radius:999px}
-.escuro .tag{background:var(--vinho2);color:var(--ouro)}
-.escuro ul{color:var(--texto-claro)}
-.sw{flex:1;display:flex;flex-direction:column;gap:12px}
-.sw .cor{height:200px;border-radius:8px}
-.sw p{font-size:24px}
-.fase{flex:1;display:flex;flex-direction:column;gap:14px;border-left:4px solid var(--ouro);padding:0 0 0 28px}
-.fase p{font-size:24px}
-.barra{display:flex;align-items:center;gap:28px}
-.barra .rot{width:420px;font-size:28px;font-weight:700;color:var(--vinho)}
-.barra .trilho{flex:1;height:48px;background:var(--creme2);border-radius:6px;display:flex}
-.barra .enche{height:48px;background:var(--vinho);border-radius:6px}
-.barra .pct{width:300px;font-size:28px;color:var(--texto)}
-.col ul{font-size:30px;line-height:1.55}
-.col h3{font-size:36px}
-.destaque{background:var(--creme2);border-left:6px solid var(--vermelho);border-radius:6px;padding:28px 36px}
-.destaque p{font-size:28px;color:var(--vinho)}
-.escuro .destaque{background:var(--vinho2);border-left-color:var(--ouro)}
-.escuro .destaque p{color:var(--creme)}
-.fase p{font-size:26px}
-
-.selo-mini{position:absolute;right:112px;top:56px;width:150px;height:150px}
-.prod{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.pc{background:#FFFDF9;border-radius:8px;border-top:6px solid var(--vermelho);padding:32px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(62,11,20,.08)}
-.pc .bairro{font-size:24px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-esc)}
-.pc h3{font-size:34px}
-.pc .dados{font-size:26px;color:var(--texto)}
-.pc .preco{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;color:var(--vermelho);line-height:1.1}
-.pc p{font-size:24px;line-height:1.35}
-.pc .gancho{font-style:italic;color:var(--vinho)}
-.pc .rot{font-size:24px;font-weight:700;color:var(--vinho)}
-td.c,th.c{text-align:center}
-
-section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden}aside{display:none}.foot{box-sizing:border-box}
-html,body{margin:0;background:#1E060B}body{scroll-snap-type:y mandatory;overflow-y:scroll;height:100vh}
-.frame{height:100vh;display:flex;align-items:center;justify-content:center;scroll-snap-align:start;overflow:hidden}
-.scaler{width:1920px;height:1080px;flex:none;transform-origin:center center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.nav{position:fixed;right:20px;bottom:16px;font:14px 'Montserrat',sans-serif;opacity:.85}.nav a{color:#C9A24A;margin-left:16px}</style></head><body><div class="frame"><div class="scaler"><section id="cover" class="escuro" style="justify-content:center;gap:32px" data-transition="fade">
-<div kind="rect" style="position:absolute;left:0;top:0;width:24px;height:1080px;background:#C8102E"></div>
-<p class="olho anim">Patrimóvel Rio · Plano de tráfego pago 2027</p>
-<h1 class="anim d1" style="width:1000px;font-size:84px">7 lançamentos na<br><span class="script">Zona Sul do Rio</span></h1>
-<hr class="fio anim d2">
-<p class="anim d2" style="font-size:34px;width:1000px;color:#E9D9C9">Plano de Meta Ads para vender os studios de Ipanema, Copacabana e Leblon com os consultores da <b style="color:#FBF6EE">Diretoria Gênesis</b>, de Patricia Méro.</p>
-<img class="anim d3" src="selo-genesis.png" alt="Selo Diretoria Gênesis, Patricia Méro, Patrimóvel" style="position:absolute;right:150px;top:250px;width:520px;height:520px">
-<div class="foot"><p>Preparado pela Strategic</p><p>Dezembro 2026</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="produtos" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Os produtos</p>
-<h2>O que vamos anunciar</h2>
-<table><tr><th style="width:230px">Bairro</th><th>Endereço</th><th>Empreendimento</th><th class="c" style="width:150px">Unidades</th><th style="width:220px">Metragem</th><th style="width:260px">A partir de</th></tr><tr><td><b>Ipanema</b></td><td>Rua Alberto de Campos, 176</td><td>MO.dO Ipanema</td><td class="c">17</td><td>35 a 75 m²</td><td>R$ 1.225.700</td></tr><tr><td><b>Ipanema</b></td><td>Rua Nascimento Silva</td><td>[nome]</td><td class="c">86</td><td>37 a 67 m²</td><td>[R$ __]</td></tr><tr><td><b>Ipanema</b></td><td>Rua Farme de Amoedo</td><td>[nome]</td><td class="c">74</td><td>39 a 88 m²</td><td>[R$ __]</td></tr><tr><td><b>Copacabana</b></td><td>Rua Santa Clara</td><td>[nome]</td><td class="c">50</td><td>40 a 45 m²</td><td>[R$ __]</td></tr><tr><td><b>Copacabana</b></td><td>Av. N. Sra. de Copacabana, 437</td><td>Quadra Copa Studios</td><td class="c">100</td><td>33 a 71 m²</td><td>R$ 1.080.000</td></tr><tr><td><b>Leme / Copa</b></td><td>Rua Felipe de Oliveira</td><td>[nome]</td><td class="c">68</td><td>33 a 67 m²</td><td>[R$ __]</td></tr><tr><td><b>Leblon</b></td><td>Rua Bartolomeu Mitre</td><td>[nome]</td><td class="c">67</td><td>37 a 93 m²</td><td>[R$ __]</td></tr></table>
-<p style="font-size:24px">462 unidades no total, quase todas studios, doubles e gardens: produto de investimento para temporada.</p>
-<div class="foot"><p>Fonte: post da Patricia de 10/11/2026 e estudos da Strategic. Campos entre colchetes a confirmar com a diretoria</p><p>02</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="tese" class="escuro rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">A tese da campanha</p>
-<h2 style="width:1400px">Vender rentabilidade,<br>não metro quadrado</h2>
-<div class="cards">
-<div class="card anim"><p class="num">01</p><h3>Quem compra</h3><p>Investidor que quer renda com temporada na Zona Sul. Mora no Rio, em outras capitais ou fora do Brasil.</p></div>
-<div class="card anim d1"><p class="num">02</p><h3>O que convence</h3><p>Quanto o studio rende por mês, com diárias reais do Airbnb no bairro. Os estudos já estão prontos para MO.dO e Quadra Copa.</p></div>
-<div class="card anim d2"><p class="num">03</p><h3>Como fecha</h3><p>Lead recebe o estudo e a tabela e cai no WhatsApp de um consultor da Gênesis especialista naquele produto.</p></div>
-</div>
-<div class="foot"><p>Diretoria Gênesis · Patrimóvel Rio</p><p>03</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="estrutura" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Estrutura no Meta Ads</p>
-<h2>Uma campanha por bairro</h2>
-<table>
-<tr><th style="width:400px">Campanha</th><th>Conjuntos de anúncios</th><th style="width:380px">Objetivo</th><th style="width:330px">Destino</th></tr>
-<tr><td><b>Ipanema</b></td><td>MO.dO Ipanema · Nascimento Silva · Farme de Amoedo</td><td>Cadastros</td><td>Formulário instantâneo</td></tr>
-<tr><td><b>Copacabana e Leme</b></td><td>Quadra Copa · Santa Clara · Felipe de Oliveira</td><td>Cadastros</td><td>Formulário instantâneo</td></tr>
-<tr><td><b>Leblon</b></td><td>Bartolomeu Mitre</td><td>Cadastros</td><td>Formulário instantâneo</td></tr>
-<tr><td><b>Brasileiros no exterior</b></td><td>Quadra Copa e MO.dO, para EUA, Portugal e Europa</td><td>Cadastros</td><td>Página do estudo + WhatsApp</td></tr>
-<tr><td><b>Remarketing</b></td><td>Quem viu 50% dos vídeos ou abriu o formulário e não enviou</td><td>Tráfego / mensagens</td><td>WhatsApp da Gênesis</td></tr>
-</table>
-<p style="font-size:24px">Um conjunto por produto para saber exatamente quanto custa o lead de cada empreendimento.</p>
-<div class="foot"><p>5 campanhas, 9 conjuntos, verba concentrada no que vende</p><p>04</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="ipanema" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Produtos · Ipanema</p>
-<h2>Ipanema: três endereços</h2>
-<div class="prod">
-<div class="pc anim"><p class="bairro">Alberto de Campos, 176</p><h3>MO.dO Ipanema</h3><p class="dados">17 unidades · studios e doubles de 35 a 75 m²</p><p class="preco">a partir de R$ 1,2 mi</p><p><span class="rot">Ângulo:</span> prédio boutique com obras de arte; escassez</p><p class="gancho">“Só 17 unidades entre a Lagoa e a praia. Quanto isso rende por mês?”</p></div>
-<div class="pc anim"><p class="bairro">Rua Nascimento Silva</p><h3>[nome a confirmar]</h3><p class="dados">86 unidades · studios, gardens e coberturas de 37 a 67 m²</p><p class="preco">[a partir de R$ __]</p><p><span class="rot">Ângulo:</span> endereço clássico, variedade de plantas</p><p class="gancho">“Studio na rua mais charmosa de Ipanema, a 4 quadras do mar.”</p></div>
-<div class="pc anim"><p class="bairro">Rua Farme de Amoedo</p><h3>[nome a confirmar]</h3><p class="dados">74 unidades · de 39 a 88 m²</p><p class="preco">[a partir de R$ __]</p><p><span class="rot">Ângulo:</span> rua mais desejada por turista em Ipanema</p><p class="gancho">“Na Farme, o hóspede chega e já está na praia.”</p></div>
-</div>
-<div class="foot"><p>Valores e nomes entre colchetes a confirmar nas tabelas atuais</p><p>05</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="copacabana" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Produtos · Copacabana e Leme</p>
-<h2>Copacabana: volume e preço de entrada</h2>
-<div class="prod">
-<div class="pc anim"><p class="bairro">Av. N. Sra. de Copacabana, 437</p><h3>Quadra Copa Studios</h3><p class="dados">100 unidades · studios, gardens e double suítes de 33 a 71 m², rooftop com piscina</p><p class="preco">a partir de R$ 1,08 mi</p><p><span class="rot">Ângulo:</span> vizinho do Copacabana Palace; pagamento na obra</p><p class="gancho">“Studio na quadra do Copacabana Palace, saldo para 2029.”</p></div>
-<div class="pc anim"><p class="bairro">Rua Santa Clara</p><h3>[nome a confirmar]</h3><p class="dados">50 unidades · studios de 40 a 45 m²</p><p class="preco">[a partir de R$ __]</p><p><span class="rot">Ângulo:</span> entrada no mercado de short stay</p><p class="gancho">“Studio em Copacabana para quem quer a primeira renda de temporada.”</p></div>
-<div class="pc anim"><p class="bairro">Rua Felipe de Oliveira</p><h3>[nome a confirmar]</h3><p class="dados">68 unidades · studios, doubles e coberturas de 33 a 67 m²</p><p class="preco">[a partir de R$ __]</p><p><span class="rot">Ângulo:</span> Leme tranquilo com demanda de Copacabana</p><p class="gancho">“Entre o Leme e Copacabana, longe do barulho, perto do mar.”</p></div>
-</div>
-<div class="foot"><p>Valores e nomes entre colchetes a confirmar nas tabelas atuais</p><p>06</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="leblon" class="escuro rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Produto · Leblon</p>
-<h2>Leblon: o produto premium</h2>
-<div style="display:flex;gap:48px;align-items:flex-start">
-<div class="pc" style="flex:1"><p class="bairro">Rua Bartolomeu Mitre</p><h3>[nome a confirmar]</h3><p class="dados">67 unidades · studios, up gardens e doubles de 37 a 93 m² · a 50 m do metrô</p><p class="preco">[a partir de R$ __]</p></div>
-<div style="flex:1.2;display:flex;flex-direction:column;gap:24px">
-<h3>Como anunciar</h3>
-<ul><li>Público de renda mais alta e investidores de fora do Rio</li><li>Ângulo: endereço mais valorizado do Rio, a 50 m do metrô</li><li>Gancho: “Leblon a 50 metros do metrô. Ainda existe studio novo aqui.”</li><li>Formato: vídeo da rua e do entorno com consultor da Gênesis</li></ul>
-</div></div>
-<div class="foot"><p>Diretoria Gênesis · Patrimóvel Rio</p><p>07</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="publicos" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Públicos</p>
-<h2>Para quem os anúncios aparecem</h2>
-<table>
-<tr><th style="width:420px">Público</th><th>Como montar</th><th style="width:400px">Produtos</th></tr>
-<tr><td><b>Investidor do Rio</b></td><td>Rio e Grande Rio, 30 a 65 anos, interesses em investimentos, imóveis, Airbnb</td><td>Todos</td></tr>
-<tr><td><b>Investidor de outras capitais</b></td><td>SP, BH, Brasília, Curitiba e Porto Alegre, mesmos interesses</td><td>Ipanema e Leblon</td></tr>
-<tr><td><b>Brasileiros no exterior</b></td><td>EUA, Portugal, Reino Unido, Irlanda e Espanha, idioma português</td><td>Quadra Copa e MO.dO</td></tr>
-<tr><td><b>Semelhantes</b></td><td>Lookalike 1% de leads qualificados e de compradores da Gênesis</td><td>Todos, a partir do 2º mês</td></tr>
-<tr><td><b>Remarketing</b></td><td>Vídeo 50%, formulário aberto, engajamento com @patriciamero</td><td>Todos</td></tr>
-</table>
-<div class="foot"><p>Recomendação: públicos amplos, com o criativo fazendo a segmentação</p><p>08</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="criativos" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Criativos</p>
-<h2>Quatro formatos por produto</h2>
-<div class="cards">
-<div class="card anim"><span class="tag">Reels 9:16</span><h3>Consultor no local</h3><p>Gênesis mostrando a rua, a praia e o decorado. Rosto nos 3 primeiros segundos.</p></div>
-<div class="card anim d1"><span class="tag">Carrossel 4:5</span><h3>Quanto rende</h3><p>Diária média, ocupação e líquido por mês, tirados do estudo de rentabilidade.</p></div>
-<div class="card anim d2"><span class="tag">Estático 4:5</span><h3>Preço de entrada</h3><p>Foto do produto, “a partir de”, metragem e selo da Gênesis.</p></div>
-<div class="card anim d3"><span class="tag">Vídeo narrado</span><h3>Tour do bairro</h3><p>Imagens do book e do entorno, legenda e chamada para o estudo.</p></div>
-</div>
-<p style="font-size:24px">Todas as peças levam o selo da Diretoria Gênesis e o logo da Patrimóvel.</p>
-<div class="foot"><p>3 a 5 criativos ativos por conjunto, troca a cada 2 ou 3 semanas</p><p>09</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="atendimento" class="escuro rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Do lead à visita</p>
-<h2>Atendimento da Gênesis</h2>
-<div class="cards">
-<div class="card anim"><p class="num">1</p><h3>Formulário</h3><p>Nome, WhatsApp, objetivo (morar ou investir), faixa de investimento e prazo.</p></div>
-<div class="card anim d1"><p class="num">2</p><h3>Distribuição</h3><p>Cada produto tem consultores da Gênesis responsáveis. Lead chega em tempo real.</p></div>
-<div class="card anim d2"><p class="num">3</p><h3>Primeiro contato</h3><p>Em até 5 minutos, com o estudo e a tabela do produto que a pessoa pediu.</p></div>
-<div class="card anim d3"><p class="num">4</p><h3>Retorno</h3><p>Consultor marca no CRM: qualificado, visita, proposta, venda. É isso que otimiza a campanha.</p></div>
-</div>
-<div class="foot"><p>Sem retorno do CRM a campanha otimiza para lead barato, não para venda</p><p>10</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="orcamento" class="rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Investimento</p>
-<h2>Verba mensal por campanha</h2>
-<p>Verba de mídia sugerida: <b style="color:#3E0B14">[R$ ____ por mês]</b>, a definir com a Patricia.</p>
-<div style="display:flex;flex-direction:column;gap:24px">
-<div class="barra"><p class="rot">Ipanema</p><div class="trilho"><div class="enche" style="width:35%"></div></div><p class="pct">35% · [R$ __]</p></div>
-<div class="barra"><p class="rot">Copacabana e Leme</p><div class="trilho"><div class="enche" style="width:30%;background:#8A6A22"></div></div><p class="pct">30% · [R$ __]</p></div>
-<div class="barra"><p class="rot">Leblon</p><div class="trilho"><div class="enche" style="width:15%;background:#C9A24A"></div></div><p class="pct">15% · [R$ __]</p></div>
-<div class="barra"><p class="rot">Exterior</p><div class="trilho"><div class="enche" style="width:10%;background:#5A1220"></div></div><p class="pct">10% · [R$ __]</p></div>
-<div class="barra"><p class="rot">Remarketing</p><div class="trilho"><div class="enche" style="width:10%;background:#C8102E"></div></div><p class="pct">10% · [R$ __]</p></div>
-</div>
-<p style="font-size:24px">Divisão inicial. A partir da semana 5 a verba migra para os produtos com menor custo por visita e por venda.</p>
-<div class="foot"><p>Valores de mídia; honorários da agência à parte</p><p>11</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="cronograma" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Cronograma · 90 dias</p>
-<h2>Do lançamento à escala</h2>
-<div style="display:flex;gap:40px">
-<div class="fase anim"><p class="olho">Semanas 1–2</p><h3>Base</h3><p>Tabelas e books atualizados, formulários, divisão de consultores por produto, gravação dos primeiros vídeos.</p></div>
-<div class="fase anim d1"><p class="olho">Semanas 3–6</p><h3>Teste</h3><p>As 5 campanhas no ar. Comparar custo por lead e qualidade de cada produto.</p></div>
-<div class="fase anim d2"><p class="olho">Semanas 7–10</p><h3>Otimização</h3><p>Corta produto e criativo que não gera visita, reforça os que geram.</p></div>
-<div class="fase anim d3"><p class="olho">Semanas 11–13</p><h3>Escala</h3><p>Aumenta verba nos produtos que vendem, abre lookalike de compradores.</p></div>
-</div>
-<div class="destaque"><p><b>Acompanhamento:</b> otimização 2 vezes por semana e relatório mensal por produto para a Patricia.</p></div>
-<div class="foot"><p>Início sugerido: janeiro de 2027</p><p>12</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="metas" class=" rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Como vamos medir</p>
-<h2>Metas por produto</h2>
-<table>
-<tr><th style="width:420px">Produto</th><th>Leads / mês</th><th>Custo por lead</th><th>Visitas</th><th>Vendas</th></tr>
-<tr><td><b>MO.dO Ipanema</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-<tr><td><b>Nascimento Silva</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-<tr><td><b>Farme de Amoedo</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-<tr><td><b>Quadra Copa Studios</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-<tr><td><b>Santa Clara</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-<tr><td><b>Felipe de Oliveira</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-<tr><td><b>Bartolomeu Mitre</b></td><td>[__]</td><td>[R$ __]</td><td>[__]</td><td>[__]</td></tr>
-</table>
-<div class="foot"><p>Metas fechadas após as 2 primeiras semanas de teste</p><p>13</p></div>
-</section>
-</div></div><div class="frame"><div class="scaler"><section id="proximos" class="escuro rodape">
-<img class="selo-mini" src="selo-genesis.png" alt="Selo Diretoria Gênesis">
-<p class="olho">Próximos passos</p>
-<h2 style="font-size:76px"><span class="script">O que precisamos</span> para começar</h2>
-<div class="cards">
-<div class="card anim"><p class="num">1</p><h3>Produtos</h3><p>Nome, tabela atualizada e book dos 7 empreendimentos.</p></div>
-<div class="card anim d1"><p class="num">2</p><h3>Prioridade</h3><p>Quais lançamentos a Gênesis quer empurrar primeiro.</p></div>
-<div class="card anim d2"><p class="num">3</p><h3>Consultores</h3><p>Quem atende cada produto e o WhatsApp de cada um.</p></div>
-<div class="card anim d3"><p class="num">4</p><h3>Acessos</h3><p>Gerenciador de Negócios, página e conta de anúncios.</p></div>
-</div>
-<div class="foot"><p>Strategic × Diretoria Gênesis</p><p>14</p></div>
-</section>
-</div></div><div class="nav"><span style="color:#C9A24A">↑ ↓ para navegar</span><a href="Plano-de-Campanha-Diretoria-Genesis.pdf" download>Baixar PDF</a></div>
-<script>function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080)*0.96;document.querySelectorAll('.scaler').forEach(e=>e.style.transform='scale('+s+')')}
-addEventListener('resize',fit);fit();const fr=[...document.querySelectorAll('.frame')];
-addEventListener('keydown',e=>{const i=Math.round(document.body.scrollTop/innerHeight);let n=i;
-if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key))n=i+1;else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key))n=i-1;else return;
-e.preventDefault();n=Math.max(0,Math.min(fr.length-1,n));fr[n].scrollIntoView({behavior:'smooth'})});</script></body></html>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plano de tráfego | Diretoria Gênesis</title><meta name="robots" content="noindex"><link rel="icon" href="selo-genesis.png"><style>
+@font-face{font-family:Playfair;src:url(fontes/playfair.woff2) format("woff2");font-weight:400 900}
+@font-face{font-family:Mont;src:url(fontes/montserrat.woff2) format("woff2");font-weight:100 900}
+:root{--bordo:#4A0C18;--fundo:#33070F;--vinho:#6E1222;--ouro:#D9B45F;--ouroesc:#8A6420;--verm:#FF1E00;--claro:#F8EBD3;--tinta:#33141A;
+--corpo:clamp(18px,2.08vw,40px);--lado:clamp(24px,6vw,120px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--fundo);scroll-behavior:smooth}
+body{font:500 var(--corpo)/1.4 Mont,Arial,sans-serif;color:var(--claro);-webkit-font-smoothing:antialiased}
+h1,h2{font-family:Playfair,Georgia,serif;font-weight:600;line-height:1.02;letter-spacing:-.012em;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,116px)}
+.pag{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;padding:clamp(36px,5vw,96px) var(--lado)}
+.selo{position:absolute;top:clamp(20px,3vw,58px);right:clamp(20px,3.4vw,66px);width:clamp(78px,9.4vw,180px);height:auto;z-index:3}
+/* capa */
+.capa{background:var(--bordo);justify-content:space-between}
+.capa .selo{position:static;width:clamp(96px,11.5vw,220px)}
+.capa .txt{position:relative;z-index:2;width:54%}
+.capa h1{font-size:clamp(40px,5.5vw,106px);white-space:nowrap}
+.capa .txt p{margin-top:1.1em;max-width:19em}
+.louros{position:absolute;width:64vw;right:-10.5vw;top:50%;translate:0 -52%}
+.folha{transform-origin:0 0;animation:abre .5s cubic-bezier(.2,.8,.3,1) calc(var(--i)*45ms) backwards}
+@keyframes abre{from{transform:scale(0)}}
+.retrato{position:absolute;right:0;bottom:0;height:88%;width:auto;z-index:1}
+.logos{position:relative;z-index:2;display:flex;align-items:center;gap:clamp(20px,2.6vw,48px)}
+.logos img{width:clamp(54px,5.4vw,104px)}
+.pdf{color:var(--claro);font-weight:600;font-size:.8em;text-underline-offset:.3em;text-decoration-color:var(--ouro)}
+a:focus-visible{outline:3px solid var(--ouro);outline-offset:5px}
+/* diretora */
+.dir{background:#fff;color:var(--tinta);padding:0;flex-direction:row}
+.dir .foto{width:43%;align-self:stretch;position:relative}
+.dir .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 40%}
+.dir .lado{flex:1;padding:clamp(36px,5vw,96px) var(--lado) clamp(36px,5vw,96px) clamp(28px,5vw,96px);display:flex;flex-direction:column;justify-content:flex-end;gap:clamp(24px,2.6vw,50px)}
+.dir h2{color:var(--vinho)}
+.dir .cargo{font-weight:600;margin-top:.7em}
+.dir dl{display:grid;gap:clamp(18px,1.9vw,36px)}
+.dir dt{font:600 clamp(30px,3.5vw,68px)/1.1 Playfair,serif;color:var(--vinho)}
+.dir dd{margin-top:.25em}
+.dir .marca{width:clamp(54px,5.4vw,104px);margin-top:.4em}
+/* regioes */
+.regiao{background:var(--bordo);padding-bottom:0}
+.regiao.barra{background:#3D0913}.regiao.norte{background:#5A101D}
+.miolo{position:relative;z-index:2;display:grid;grid-template-columns:40% 1fr;gap:clamp(24px,4.4vw,84px);padding-top:clamp(0px,3.4vw,66px)}
+.bairros{margin-top:1em;color:var(--ouro);max-width:15em}
+.regiao ul{list-style:none;padding-right:clamp(0px,9vw,170px)}
+.regiao li{padding:clamp(14px,1.35vw,26px) 0;border-bottom:2px solid rgba(217,180,95,.42)}
+.regiao li:first-child{padding-top:0}
+.regiao li b{display:block;font:600 clamp(26px,2.9vw,56px)/1.2 Playfair,serif}
+.cena{position:absolute;left:0;bottom:0;width:100%;height:17vw;z-index:1;display:block}
+.morro{fill:rgba(0,0,0,.24)}.pred{fill:rgba(217,180,95,.2)}
+.traco path{fill:none;stroke:var(--ouro);stroke-width:3;vector-effect:non-scaling-stroke}
+/* produto */
+.prod{background:#fff;color:var(--tinta);display:grid;grid-template-columns:1fr 34%;gap:clamp(28px,5vw,96px);align-items:center}
+.prod h2{color:var(--vinho);font-size:clamp(40px,5vw,96px)}
+.prod dl{margin-top:clamp(20px,2.3vw,44px);display:grid;grid-template-columns:auto 1fr;gap:clamp(12px,1.25vw,24px) clamp(18px,2.4vw,46px)}
+.prod dt{font-weight:700;color:var(--vinho)}
+.anuncio{background:var(--bordo);color:var(--claro);aspect-ratio:4/5;display:flex;flex-direction:column;position:relative;overflow:hidden;width:100%;container-type:inline-size;align-self:end}
+.anuncio .img{height:47%;position:relative;background:var(--vinho);overflow:hidden}
+.anuncio .img .cena{height:62%;width:190%;left:-45%}
+.anuncio .img span{position:absolute;left:7cqw;top:6cqw;font-size:4.6cqw;font-weight:600}
+.anuncio .t{flex:1;padding:6cqw 7cqw 6.5cqw;display:flex;flex-direction:column}
+.anuncio strong{font:600 10.4cqw/1.04 Playfair,serif}
+.anuncio p{font-size:4.9cqw;line-height:1.35;margin-top:2.6cqw}
+.anuncio .pe{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
+.anuncio .pe img:first-child{width:14cqw}.anuncio .pe img:last-child{width:20cqw}
+/* verba */
+.verba{background:var(--fundo);justify-content:space-between;gap:40px}
+.verba table{width:100%;border-collapse:collapse}
+.verba th,.verba td{text-align:left;padding:clamp(16px,1.7vw,32px) 0;border-bottom:2px solid rgba(217,180,95,.42);vertical-align:baseline}
+.verba th{font:600 clamp(26px,3.3vw,64px)/1.15 Playfair,serif}
+.verba .v{text-align:right;color:var(--ouro);font-weight:700}
+.verba tfoot th,.verba tfoot td{border:0}
+.verba .fim{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.verba .fim img{width:clamp(54px,5.4vw,104px)}
+@media(max-width:760px){
+.capa{min-height:0;padding-bottom:0}.capa .txt{width:100%;margin-top:28px}.capa .logos{margin-top:26px;justify-content:space-between}
+.retrato{position:relative;height:auto;width:100%;margin:6px calc(var(--lado)*-1) 0 auto;right:calc(var(--lado)*-1)}
+.louros{width:128vw;right:-14vw;top:auto;bottom:-27vw;translate:none}.cena{height:24vw}
+.dir{flex-direction:column;min-height:0}.dir .foto{width:100%;aspect-ratio:1}.dir .foto img{object-position:100% 45%}
+.dir .selo{top:calc(100vw - 94px);right:auto;left:20px}
+.miolo{grid-template-columns:1fr;padding-top:70px}.regiao{padding-bottom:26vw;min-height:0}.regiao h2{padding-right:70px}.regiao ul{padding:0}
+.prod{grid-template-columns:1fr;min-height:0;padding-top:120px}.prod dl{grid-template-columns:1fr;gap:4px}.prod dd{margin-bottom:14px}
+.verba{min-height:0;padding-top:110px}.verba td:nth-child(2){display:none}
+}
+@media(prefers-reduced-motion:reduce){.folha{animation:none}html{scroll-behavior:auto}}
+@page{size:1440px 810px;margin:0}
+@media print{html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.pag{height:810px;min-height:0;break-after:page;break-inside:avoid}.pag:last-child{break-after:auto}.folha{animation:none}.pdf{display:none}}
+</style></head><body>
+<section class="pag capa"><svg class="louros" viewBox="-520 -520 1040 1040" aria-hidden="true"><defs><linearGradient id="au" gradientUnits="userSpaceOnUse" x1="0" y1="-70" x2="0" y2="70"><stop stop-color="#F0D58F"/><stop offset="1" stop-color="#B8893A"/></linearGradient></defs><g fill="none" stroke="#C9A24A" stroke-width="5"><path d="M59.8 425.8A430 430 0 0 0 104.0 -417.2"/><path d="M-59.8 425.8A430 430 0 0 1 -104.0 -417.2"/></g><g fill="#D9B45F"><g transform="translate(-89.4 420.6) rotate(158.0)"><path class="folha" style="--i:0" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-89.4 420.6) rotate(226.0)"><path class="folha" style="--i:0" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-137.2 407.5) rotate(164.6)"><path class="folha" style="--i:1" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-137.2 407.5) rotate(232.6)"><path class="folha" style="--i:1" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-183.1 389.1) rotate(171.2)"><path class="folha" style="--i:2" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-183.1 389.1) rotate(239.2)"><path class="folha" style="--i:2" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-226.6 365.5) rotate(177.8)"><path class="folha" style="--i:3" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-226.6 365.5) rotate(245.8)"><path class="folha" style="--i:3" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-267.1 337.0) rotate(184.4)"><path class="folha" style="--i:4" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-267.1 337.0) rotate(252.4)"><path class="folha" style="--i:4" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-304.1 304.1) rotate(191.0)"><path class="folha" style="--i:5" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-304.1 304.1) rotate(259.0)"><path class="folha" style="--i:5" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-337.0 267.1) rotate(197.6)"><path class="folha" style="--i:6" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-337.0 267.1) rotate(265.6)"><path class="folha" style="--i:6" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-365.5 226.6) rotate(204.2)"><path class="folha" style="--i:7" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-365.5 226.6) rotate(272.2)"><path class="folha" style="--i:7" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-389.1 183.1) rotate(210.8)"><path class="folha" style="--i:8" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-389.1 183.1) rotate(278.8)"><path class="folha" style="--i:8" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-407.5 137.2) rotate(217.4)"><path class="folha" style="--i:9" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-407.5 137.2) rotate(285.4)"><path class="folha" style="--i:9" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-420.6 89.4) rotate(224.0)"><path class="folha" style="--i:10" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-420.6 89.4) rotate(292.0)"><path class="folha" style="--i:10" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-428.1 40.5) rotate(230.6)"><path class="folha" style="--i:11" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-428.1 40.5) rotate(298.6)"><path class="folha" style="--i:11" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-429.9 -9.0) rotate(237.2)"><path class="folha" style="--i:12" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-429.9 -9.0) rotate(305.2)"><path class="folha" style="--i:12" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-426.0 -58.4) rotate(243.8)"><path class="folha" style="--i:13" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-426.0 -58.4) rotate(311.8)"><path class="folha" style="--i:13" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-416.5 -106.9) rotate(250.4)"><path class="folha" style="--i:14" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-416.5 -106.9) rotate(318.4)"><path class="folha" style="--i:14" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-401.4 -154.1) rotate(257.0)"><path class="folha" style="--i:15" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-401.4 -154.1) rotate(325.0)"><path class="folha" style="--i:15" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-381.1 -199.2) rotate(263.6)"><path class="folha" style="--i:16" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-381.1 -199.2) rotate(331.6)"><path class="folha" style="--i:16" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-355.6 -241.7) rotate(270.2)"><path class="folha" style="--i:17" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-355.6 -241.7) rotate(338.2)"><path class="folha" style="--i:17" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-325.5 -281.0) rotate(276.8)"><path class="folha" style="--i:18" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-325.5 -281.0) rotate(344.8)"><path class="folha" style="--i:18" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-291.1 -316.5) rotate(283.4)"><path class="folha" style="--i:19" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-291.1 -316.5) rotate(351.4)"><path class="folha" style="--i:19" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-252.7 -347.9) rotate(290.0)"><path class="folha" style="--i:20" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-252.7 -347.9) rotate(358.0)"><path class="folha" style="--i:20" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-211.1 -374.6) rotate(296.6)"><path class="folha" style="--i:21" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-211.1 -374.6) rotate(364.6)"><path class="folha" style="--i:21" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-166.6 -396.4) rotate(303.2)"><path class="folha" style="--i:22" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-166.6 -396.4) rotate(371.2)"><path class="folha" style="--i:22" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-120.0 -412.9) rotate(309.8)"><path class="folha" style="--i:23" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(-120.0 -412.9) rotate(377.8)"><path class="folha" style="--i:23" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(89.4 420.6) rotate(-46.0)"><path class="folha" style="--i:0" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(89.4 420.6) rotate(22.0)"><path class="folha" style="--i:0" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(137.2 407.5) rotate(-52.6)"><path class="folha" style="--i:1" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(137.2 407.5) rotate(15.4)"><path class="folha" style="--i:1" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(183.1 389.1) rotate(-59.2)"><path class="folha" style="--i:2" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(183.1 389.1) rotate(8.8)"><path class="folha" style="--i:2" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(226.6 365.5) rotate(-65.8)"><path class="folha" style="--i:3" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(226.6 365.5) rotate(2.2)"><path class="folha" style="--i:3" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(267.1 337.0) rotate(-72.4)"><path class="folha" style="--i:4" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(267.1 337.0) rotate(-4.4)"><path class="folha" style="--i:4" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(304.1 304.1) rotate(-79.0)"><path class="folha" style="--i:5" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(304.1 304.1) rotate(-11.0)"><path class="folha" style="--i:5" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(337.0 267.1) rotate(-85.6)"><path class="folha" style="--i:6" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(337.0 267.1) rotate(-17.6)"><path class="folha" style="--i:6" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(365.5 226.6) rotate(-92.2)"><path class="folha" style="--i:7" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(365.5 226.6) rotate(-24.2)"><path class="folha" style="--i:7" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(389.1 183.1) rotate(-98.8)"><path class="folha" style="--i:8" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(389.1 183.1) rotate(-30.8)"><path class="folha" style="--i:8" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(407.5 137.2) rotate(-105.4)"><path class="folha" style="--i:9" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(407.5 137.2) rotate(-37.4)"><path class="folha" style="--i:9" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(420.6 89.4) rotate(-112.0)"><path class="folha" style="--i:10" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(420.6 89.4) rotate(-44.0)"><path class="folha" style="--i:10" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(428.1 40.5) rotate(-118.6)"><path class="folha" style="--i:11" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(428.1 40.5) rotate(-50.6)"><path class="folha" style="--i:11" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(429.9 -9.0) rotate(-125.2)"><path class="folha" style="--i:12" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(429.9 -9.0) rotate(-57.2)"><path class="folha" style="--i:12" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(426.0 -58.4) rotate(-131.8)"><path class="folha" style="--i:13" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(426.0 -58.4) rotate(-63.8)"><path class="folha" style="--i:13" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(416.5 -106.9) rotate(-138.4)"><path class="folha" style="--i:14" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(416.5 -106.9) rotate(-70.4)"><path class="folha" style="--i:14" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(401.4 -154.1) rotate(-145.0)"><path class="folha" style="--i:15" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(401.4 -154.1) rotate(-77.0)"><path class="folha" style="--i:15" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(381.1 -199.2) rotate(-151.6)"><path class="folha" style="--i:16" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(381.1 -199.2) rotate(-83.6)"><path class="folha" style="--i:16" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(355.6 -241.7) rotate(-158.2)"><path class="folha" style="--i:17" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(355.6 -241.7) rotate(-90.2)"><path class="folha" style="--i:17" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(325.5 -281.0) rotate(-164.8)"><path class="folha" style="--i:18" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(325.5 -281.0) rotate(-96.8)"><path class="folha" style="--i:18" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(291.1 -316.5) rotate(-171.4)"><path class="folha" style="--i:19" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(291.1 -316.5) rotate(-103.4)"><path class="folha" style="--i:19" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(252.7 -347.9) rotate(-178.0)"><path class="folha" style="--i:20" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(252.7 -347.9) rotate(-110.0)"><path class="folha" style="--i:20" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(211.1 -374.6) rotate(-184.6)"><path class="folha" style="--i:21" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(211.1 -374.6) rotate(-116.6)"><path class="folha" style="--i:21" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(166.6 -396.4) rotate(-191.2)"><path class="folha" style="--i:22" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(166.6 -396.4) rotate(-123.2)"><path class="folha" style="--i:22" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(120.0 -412.9) rotate(-197.8)"><path class="folha" style="--i:23" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g><g transform="translate(120.0 -412.9) rotate(-129.8)"><path class="folha" style="--i:23" d="M0 0C16 -17 44 -17 66 0C44 11 16 11 0 0Z"/></g></g></svg><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><div class="txt"><h1>Plano de tráfego<br>Diretoria Gênesis</h1><p>Os lançamentos da equipe de Patricia Méro em campanha no Instagram e no Facebook.</p></div><div class="logos"><img src="patrimovel-icone.svg" alt="Patrimóvel"><a class="pdf" href="Plano-de-Trafego-Diretoria-Genesis.pdf">Baixar em PDF</a></div><img class="retrato" src="patricia.webp" alt="Patricia Méro"></section>
+<section class="pag dir"><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><div class="foto"><img src="patricia-patrimovel.jpg" alt="Patricia Méro em evento da Patrimóvel"></div><div class="lado"><div><h2>Patricia Méro</h2><p class="cargo">Diretora Comercial da Patrimóvel Rio</p></div><dl><div><dt>Mais de 22 anos em vendas</dt><dd>Imóveis de médio e alto padrão e de luxo</dd></div><div><dt>Diretoria campeã em 2026</dt><dd>Primeiro lugar em setembro e no trimestre</dd></div></dl><img class="marca" src="patrimovel-icone.svg" alt="Patrimóvel"></div></section>
+<section class="pag regiao sul" id="sul"><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><div class="miolo"><div><h2>Zona Sul</h2><p class="bairros">Ipanema, Leblon, Copacabana, Botafogo e Flamengo</p></div><ul><li><b>Lançamento 1</b><span>Bairro, plantas e valor de entrada</span></li><li><b>Lançamento 2</b><span>Bairro, plantas e valor de entrada</span></li><li><b>Lançamento 3</b><span>Bairro, plantas e valor de entrada</span></li></ul></div><svg class="cena " viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="morro" d="M0 215C8 211 32 211 50 190C68 169 91 109 105 88C119 67 124 61 135 62C146 63 156 80 168 96C180 112 193 154 205 160C217 166 229 139 240 132C251 125 260 115 272 120C284 125 294 143 310 160C326 177 343 209 370 222C397 235 438 239 470 240C502 241 532 236 560 226C588 216 617 198 640 180C663 162 683 138 700 118C717 98 732 73 742 62C752 51 753 49 760 50C767 51 770 55 782 70C794 85 810 119 830 140C850 161 875 182 900 196C925 210 958 225 980 226C1002 227 1014 208 1030 200C1046 192 1060 176 1075 176C1090 176 1106 194 1120 200C1134 206 1149 224 1160 214C1171 204 1177 162 1186 140C1195 118 1205 96 1216 84C1227 72 1238 65 1250 66C1262 67 1275 74 1286 88C1297 102 1307 127 1316 150C1325 173 1319 209 1340 226C1361 243 1423 246 1440 250V300H0Z"/><path class="pred" d="M400 300V260H426V300H431V242H449V300H454V266H484V300H489V234H511V300H516V254H544V300H549V246H569V300H574V270H608V300H613Z"/><g class="traco"><path d="M0 215C8 211 32 211 50 190C68 169 91 109 105 88C119 67 124 61 135 62C146 63 156 80 168 96C180 112 193 154 205 160C217 166 229 139 240 132C251 125 260 115 272 120C284 125 294 143 310 160C326 177 343 209 370 222C397 235 438 239 470 240C502 241 532 236 560 226C588 216 617 198 640 180C663 162 683 138 700 118C717 98 732 73 742 62C752 51 753 49 760 50C767 51 770 55 782 70C794 85 810 119 830 140C850 161 875 182 900 196C925 210 958 225 980 226C1002 227 1014 208 1030 200C1046 192 1060 176 1075 176C1090 176 1106 194 1120 200C1134 206 1149 224 1160 214C1171 204 1177 162 1186 140C1195 118 1205 96 1216 84C1227 72 1238 65 1250 66C1262 67 1275 74 1286 88C1297 102 1307 127 1316 150C1325 173 1319 209 1340 226C1361 243 1423 246 1440 250"/><path d="M760 50V14M744 25H776"/><path d="M1075 176L1222 80" stroke-width="1.5"/></g></svg></section><section class="pag regiao barra" id="barra"><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><div class="miolo"><div><h2>Barra e Recreio</h2><p class="bairros">Barra da Tijuca, Barra Olímpica e Recreio</p></div><ul><li><b>Lançamento 1</b><span>Bairro, plantas e valor de entrada</span></li><li><b>Lançamento 2</b><span>Bairro, plantas e valor de entrada</span></li><li><b>Lançamento 3</b><span>Bairro, plantas e valor de entrada</span></li></ul></div><svg class="cena " viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="morro" d="M0 262C8 258 35 242 50 236C65 230 77 225 90 226C103 227 115 233 130 240C145 247 135 261 180 266C225 271 313 271 400 270C487 269 630 268 700 262C770 256 788 248 820 236C852 224 872 201 890 190C908 179 914 170 930 168C946 166 968 172 985 176C1002 180 1017 194 1030 190C1043 186 1054 170 1062 150C1070 130 1073 87 1078 70C1083 53 1080 53 1092 48C1104 43 1130 42 1150 42C1170 42 1196 43 1210 46C1224 49 1225 48 1232 60C1239 72 1240 102 1250 120C1260 138 1273 154 1290 170C1307 186 1325 202 1350 214C1375 226 1425 236 1440 240V300H0Z"/><path class="pred" d="M250 300V230H280V300H285V204H309V300H314V242H348V300H353V182H377V300H382V216H412V300H417V196H443V300H448V238H486V300H491V174H515V300H520V222H550V300H555V204H589V300H594V234H618V300H623V250H655V300H660Z"/><g class="traco"><path d="M0 262C8 258 35 242 50 236C65 230 77 225 90 226C103 227 115 233 130 240C145 247 135 261 180 266C225 271 313 271 400 270C487 269 630 268 700 262C770 256 788 248 820 236C852 224 872 201 890 190C908 179 914 170 930 168C946 166 968 172 985 176C1002 180 1017 194 1030 190C1043 186 1054 170 1062 150C1070 130 1073 87 1078 70C1083 53 1080 53 1092 48C1104 43 1130 42 1150 42C1170 42 1196 43 1210 46C1224 49 1225 48 1232 60C1239 72 1240 102 1250 120C1260 138 1273 154 1290 170C1307 186 1325 202 1350 214C1375 226 1425 236 1440 240"/></g></svg></section><section class="pag regiao norte" id="norte"><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><div class="miolo"><div><h2>Zona Norte</h2><p class="bairros">Tijuca, Méier, Penha e região</p></div><ul><li><b>Lançamento 1</b><span>Bairro, plantas e valor de entrada</span></li><li><b>Lançamento 2</b><span>Bairro, plantas e valor de entrada</span></li><li><b>Lançamento 3</b><span>Bairro, plantas e valor de entrada</span></li></ul></div><svg class="cena " viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="morro" d="M0 250C15 248 60 241 90 236C120 231 156 233 180 220C204 207 221 177 236 160C251 143 259 128 270 120C281 112 286 113 300 112C314 111 338 109 352 112C366 115 373 116 384 130C395 144 400 178 416 196C432 214 449 231 480 236C511 241 560 236 600 226C640 216 687 192 720 176C753 160 775 140 800 130C825 120 848 127 870 118C892 109 914 88 930 76C946 64 956 48 968 48C980 48 985 61 1000 74C1015 87 1038 118 1060 124C1082 130 1108 107 1130 110C1152 113 1163 127 1190 140C1217 153 1248 176 1290 190C1332 204 1415 220 1440 226V300H0Z"/><path class="pred" d="M500 300V256H524V300H529V270H561V300H566V242H588V300H593V260H621V300H626V248H660V300H665V264H687V300H692V238H722V300H727V258H753V300H758Z"/><g class="traco"><path d="M0 250C15 248 60 241 90 236C120 231 156 233 180 220C204 207 221 177 236 160C251 143 259 128 270 120C281 112 286 113 300 112C314 111 338 109 352 112C366 115 373 116 384 130C395 144 400 178 416 196C432 214 449 231 480 236C511 241 560 236 600 226C640 216 687 192 720 176C753 160 775 140 800 130C825 120 848 127 870 118C892 109 914 88 930 76C946 64 956 48 968 48C980 48 985 61 1000 74C1015 87 1038 118 1060 124C1082 130 1108 107 1130 110C1152 113 1163 127 1190 140C1217 153 1248 176 1290 190C1332 204 1415 220 1440 226"/><path d="M302 112V84H312V58L318 44L324 58V74H332V58L338 44L344 58V84H352V112"/></g></svg></section>
+<section class="pag prod"><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><div><h2>Cada lançamento em uma página</h2><dl><dt>Produto</dt><dd>Endereço, plantas e valor de entrada</dd><dt>Ângulo</dt><dd>O argumento que faz o cliente parar no anúncio</dd><dt>Público</dt><dd>Quem compra e em quais bairros está</dd><dt>Criativo</dt><dd>Vídeo, carrossel ou arte única</dd><dt>Verba</dt><dd>Valor por dia e por mês</dd></dl></div><div class="anuncio"><div class="img"><span>Foto do empreendimento</span><svg class="cena " viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="morro" d="M0 215C8 211 32 211 50 190C68 169 91 109 105 88C119 67 124 61 135 62C146 63 156 80 168 96C180 112 193 154 205 160C217 166 229 139 240 132C251 125 260 115 272 120C284 125 294 143 310 160C326 177 343 209 370 222C397 235 438 239 470 240C502 241 532 236 560 226C588 216 617 198 640 180C663 162 683 138 700 118C717 98 732 73 742 62C752 51 753 49 760 50C767 51 770 55 782 70C794 85 810 119 830 140C850 161 875 182 900 196C925 210 958 225 980 226C1002 227 1014 208 1030 200C1046 192 1060 176 1075 176C1090 176 1106 194 1120 200C1134 206 1149 224 1160 214C1171 204 1177 162 1186 140C1195 118 1205 96 1216 84C1227 72 1238 65 1250 66C1262 67 1275 74 1286 88C1297 102 1307 127 1316 150C1325 173 1319 209 1340 226C1361 243 1423 246 1440 250V300H0Z"/><path class="pred" d="M400 300V260H426V300H431V242H449V300H454V266H484V300H489V234H511V300H516V254H544V300H549V246H569V300H574V270H608V300H613Z"/><g class="traco"><path d="M0 215C8 211 32 211 50 190C68 169 91 109 105 88C119 67 124 61 135 62C146 63 156 80 168 96C180 112 193 154 205 160C217 166 229 139 240 132C251 125 260 115 272 120C284 125 294 143 310 160C326 177 343 209 370 222C397 235 438 239 470 240C502 241 532 236 560 226C588 216 617 198 640 180C663 162 683 138 700 118C717 98 732 73 742 62C752 51 753 49 760 50C767 51 770 55 782 70C794 85 810 119 830 140C850 161 875 182 900 196C925 210 958 225 980 226C1002 227 1014 208 1030 200C1046 192 1060 176 1075 176C1090 176 1106 194 1120 200C1134 206 1149 224 1160 214C1171 204 1177 162 1186 140C1195 118 1205 96 1216 84C1227 72 1238 65 1250 66C1262 67 1275 74 1286 88C1297 102 1307 127 1316 150C1325 173 1319 209 1340 226C1361 243 1423 246 1440 250"/><path d="M760 50V14M744 25H776"/><path d="M1075 176L1222 80" stroke-width="1.5"/></g></svg></div><div class="t"><strong>Nome do lançamento</strong><p>Bairro e plantas<br>Unidades a partir de R$ 000.000</p><div class="pe"><img src="patrimovel-icone.svg" alt=""><img src="selo-genesis.png" alt=""></div></div></div></section>
+<section class="pag verba"><img class="selo" src="selo-genesis.png" alt="Selo da Diretoria Gênesis"><h2>Verba por região</h2><table><tbody><tr><th scope="row">Zona Sul</th><td>3 lançamentos</td><td class="v">A definir</td></tr><tr><th scope="row">Barra e Recreio</th><td>3 lançamentos</td><td class="v">A definir</td></tr><tr><th scope="row">Zona Norte</th><td>3 lançamentos</td><td class="v">A definir</td></tr></tbody><tfoot><tr><th scope="row">Total por mês</th><td>9 lançamentos</td><td class="v">A definir</td></tr></tfoot></table><div class="fim"><img src="patrimovel-icone.svg" alt="Patrimóvel"><span>Dezembro de 2026</span></div></section>
+</body></html>
